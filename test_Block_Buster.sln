@@ -1,0 +1,29 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio 2010
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UniRx", "UniRx.csproj", "{c0e42604-f525-414a-d762-5f783ae986cd}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UniRx.Examples", "UniRx.Examples.csproj", "{58104fd6-3858-0d6c-d370-a1b404f0dcf3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp", "Assembly-CSharp.csproj", "{41e05018-17fa-206d-a9b9-09064aad8fdf}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp-firstpass", "Assembly-CSharp-firstpass.csproj", "{09545aba-b5f9-8f58-4c63-d0aac5dbb7ae}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{c0e42604-f525-414a-d762-5f783ae986cd}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{c0e42604-f525-414a-d762-5f783ae986cd}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{58104fd6-3858-0d6c-d370-a1b404f0dcf3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{58104fd6-3858-0d6c-d370-a1b404f0dcf3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{41e05018-17fa-206d-a9b9-09064aad8fdf}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{41e05018-17fa-206d-a9b9-09064aad8fdf}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{09545aba-b5f9-8f58-4c63-d0aac5dbb7ae}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{09545aba-b5f9-8f58-4c63-d0aac5dbb7ae}.Debug|Any CPU.Build.0 = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
